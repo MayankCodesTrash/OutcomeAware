@@ -1,0 +1,58 @@
+{
+  "alphabet": "ACDEFGHIKLMNPQRSTVWY",
+  "audit_issues": [],
+  "complete_space_size": 160000,
+  "files": {
+    "measured": {
+      "columns": {
+        "y": "log enrichment ratio relative to wild type VDGV (natural log)",
+        "y_var": "measurement variance of y, from sequencing counting statistics"
+      },
+      "path": "/home/claude/OutcomeAware/data/raw/gb1_measured.pq",
+      "rows": 149361,
+      "sha256": "6af02d5a41a3591faa8a8dd6e448e37da7285656df93f4450319ebf15e968ab8"
+    },
+    "read_counts": {
+      "columns": {
+        "input": "read count in the unselected input library",
+        "selected": "read count after selection"
+      },
+      "path": "/home/claude/OutcomeAware/data/raw/gb1_read_counts.pq",
+      "rows": 149361,
+      "sha256": "6ecd86d40a102468e70314ef26c7f7f2f3705202768e3724160f73c7ae6e0cee"
+    }
+  },
+  "graph": {
+    "component_size_distribution": {
+      "149361": 1
+    },
+    "degree": {
+      "max": 76,
+      "mean": 73.55072609315685,
+      "median": 75.0,
+      "min": 22
+    },
+    "fraction_with_complete_neighbourhood": 0.18078347091945018,
+    "largest_component_size": 149361,
+    "measured_neighbour_fraction_mean": 0.9677727117520639,
+    "n_connected_components": 1,
+    "n_nodes": 149361,
+    "n_undirected_edges": 5492805,
+    "nodes_with_complete_neighbourhood": 27002,
+    "theoretical_max_degree": 76
+  },
+  "license_note": "Underlying measurements are from an eLife (CC BY 4.0) article; gpmap-tools is distributed under its own open-source license. Redistribution terms must be confirmed before any data release.",
+  "measured_genotypes": 149361,
+  "original_deposit": "NCBI BioProject PRJNA278685",
+  "positions": [
+    "V39",
+    "D40",
+    "G41",
+    "V54"
+  ],
+  "primary_publication": "Wu NC, Dai L, Olson CA, Lloyd-Smith JO, Sun R (2016) eLife 5:e16965, doi:10.7554/eLife.16965",
+  "redistribution_note": "Obtained from the gpmap-tools source distribution because the workspace network allowlist permits package registries but not journal or docs hosts. Values should be re-verified against the eLife supplementary file before any publication.",
+  "redistributor": "gpmap-tools 0.4.2 (PyPI sdist), gpmap/datasets/",
+  "role": "measured",
+  "wild_type": "VDGV"
+}

@@ -1,0 +1,107 @@
+{
+  "analysis_plan": "descriptive per-landscape means, paired differences, W/T/L and per-seed values; no confirmatory significance tests at 3 seeds",
+  "conditions": {
+    "4": {
+      "budget": 106,
+      "endpoint_entropy_nats": 0.6840587592463219,
+      "expected_walk_length": 4.273243489583333,
+      "feature_dim": 67,
+      "k": 4,
+      "mean_mutational_degree": 12.0,
+      "n_directed_edges": 3072,
+      "n_genotypes": 256,
+      "n_reachable_endpoints": 2,
+      "nested_in_previous": true,
+      "relative_coverage": 0.4140625,
+      "start_eligible": true,
+      "start_fitness_percentile": 58.984375
+    },
+    "5": {
+      "budget": 179,
+      "endpoint_entropy_nats": 0.6703776753748332,
+      "expected_walk_length": 5.157815887318566,
+      "feature_dim": 113,
+      "k": 5,
+      "mean_mutational_degree": 16.0,
+      "n_directed_edges": 10000,
+      "n_genotypes": 625,
+      "n_reachable_endpoints": 2,
+      "nested_in_previous": true,
+      "relative_coverage": 0.2864,
+      "start_eligible": true,
+      "start_fitness_percentile": 64.0
+    },
+    "6": {
+      "budget": 271,
+      "endpoint_entropy_nats": 0.6354484332250402,
+      "expected_walk_length": 5.569378042323129,
+      "feature_dim": 171,
+      "k": 6,
+      "mean_mutational_degree": 20.0,
+      "n_directed_edges": 25920,
+      "n_genotypes": 1296,
+      "n_reachable_endpoints": 2,
+      "nested_in_previous": true,
+      "relative_coverage": 0.20910493827160495,
+      "start_eligible": true,
+      "start_fitness_percentile": 67.97839506172839
+    },
+    "7": {
+      "budget": 382,
+      "endpoint_entropy_nats": 1.0838622927888653,
+      "expected_walk_length": 6.293525510290896,
+      "feature_dim": 241,
+      "k": 7,
+      "mean_mutational_degree": 24.0,
+      "n_directed_edges": 57624,
+      "n_genotypes": 2401,
+      "n_reachable_endpoints": 4,
+      "nested_in_previous": true,
+      "relative_coverage": 0.1591003748438151,
+      "start_eligible": true,
+      "start_fitness_percentile": 66.97209496043315
+    },
+    "8": {
+      "budget": 512,
+      "endpoint_entropy_nats": 1.0413336829160356,
+      "expected_walk_length": 6.983925029487964,
+      "feature_dim": 323,
+      "k": 8,
+      "mean_mutational_degree": 28.0,
+      "n_directed_edges": 114688,
+      "n_genotypes": 4096,
+      "n_reachable_endpoints": 4,
+      "nested_in_previous": true,
+      "relative_coverage": 0.125,
+      "start_eligible": true,
+      "start_fitness_percentile": 69.970703125
+    }
+  },
+  "frozen_at": "2026-12-06T17:49:01-0600",
+  "information_budget_ratio": 1.585139318885449,
+  "methods": [
+    "path_relevance",
+    "infobax",
+    "psbax_path",
+    "permuted_traffic"
+  ],
+  "n_eval_samples": 256,
+  "n_execution_paths": 20,
+  "n_rounds": 10,
+  "n_traffic_samples": 64,
+  "nesting_rule": "per position, k8 residues ordered with RFCV's residue first then alphabetically; size-k alphabet = first k",
+  "seeds": [
+    71000,
+    71001,
+    71002
+  ],
+  "source_hashes_sha256_16": {
+    "scripts/run_scaling_pilot.py": "a8dee93b527fcbc5",
+    "src/outcomeaware/acquisition/engine.py": "2d099efac1dc78ea",
+    "src/outcomeaware/acquisition/methods.py": "16e684ae2d11a0c7",
+    "src/outcomeaware/acquisition/scoring.py": "2c2824d2e3e304fc"
+  },
+  "start": "RFCV",
+  "start_selection_rule": "RFCV, present in all constructed landscapes by construction",
+  "study_type": "exploratory scaling pilot; NOT confirmatory"
+}

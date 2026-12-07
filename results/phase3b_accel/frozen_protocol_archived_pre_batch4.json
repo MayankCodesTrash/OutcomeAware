@@ -1,0 +1,90 @@
+{
+  "config": {
+    "acquisition": {
+      "budget": 512,
+      "n_eval_samples": 256,
+      "n_execution_paths": 20,
+      "n_rounds": 10,
+      "n_traffic_samples": 64
+    },
+    "benchmark": {
+      "processed_dir": "data/processed",
+      "slice": "alphabet_k8",
+      "start": "q70"
+    },
+    "config_version": 1,
+    "evolution": {
+      "delta_abs": 1e-12,
+      "delta_sigma": 0.0,
+      "rule": "uniform"
+    },
+    "execution": {
+      "blas_threads": 1,
+      "cache_dir": "results/phase3b_accel/runs",
+      "deterministic_seeds": true,
+      "per_arm_result_saving": true,
+      "resumable": true,
+      "shared_initial_posterior_cache": true
+    },
+    "methods": {
+      "comparators": [
+        "infobax",
+        "psbax_path",
+        "max_variance",
+        "random"
+      ],
+      "controls": [
+        "permuted_traffic"
+      ],
+      "primary": "path_relevance"
+    },
+    "model": {
+      "freeze_hyperparameters": true,
+      "init_extra_noise_sd": 0.3,
+      "init_main_sd": 2.0,
+      "init_pairwise_sd": 1.0,
+      "init_third_sd": 0.3,
+      "intercept_sd": 5.0,
+      "name": "calibrated_pairwise",
+      "optimise_extra_noise": true
+    },
+    "notes": {
+      "evaluation_samples": "256 retained. Nested-sample comparison against 512 showed per-seed JS shifts of up to 0.0192 nats at 256, 0.0228 at 128 and 0.0334 at 64. Those shifts are comparable to the acquisition effects of interest (0.010-0.035 AUC), so reducing below 256 is not justified. Note this cuts both ways: 256 itself carries a shift of that order at a single evaluation point, and AUC averages 11 such points, which is why the Phase 3A independent-replicate AUC floor was the much smaller 0.0036.\n",
+      "no_superiority_claim": "This is an approximation study for runtime only. It establishes nothing about OutcomeAware's computational superiority; the Phase 3B.1 profiling finding that InfoBAX-Path is cheaper per round still stands.\n"
+    },
+    "posterior": {
+      "candidate_noise": "common",
+      "mode": "coherent_uninflated"
+    },
+    "seeds": {
+      "n_seeds": 20,
+      "seed_base": 52000
+    },
+    "status": "proposed_not_launched"
+  },
+  "config_path": "configs/phase3b_accelerated.yaml",
+  "frozen_at": "2026-12-06T14:58:19-0600",
+  "methods_executed_in_order": [
+    "path_relevance",
+    "infobax",
+    "psbax_path",
+    "max_variance",
+    "random",
+    "permuted_traffic"
+  ],
+  "metric": "Jensen-Shannon DIVERGENCE in nats (not JS distance); normalised trapezoidal AUC over rounds 0-10",
+  "n_genotypes": 4096,
+  "reference_entropy_nats": 1.0413336829160356,
+  "source_hashes_sha256_16": {
+    "configs/phase3b_accelerated.yaml": "d39c1183f9c3ece2",
+    "src/outcomeaware/acquisition/bax.py": "003835bea07a5801",
+    "src/outcomeaware/acquisition/engine.py": "2d099efac1dc78ea",
+    "src/outcomeaware/acquisition/methods.py": "16e684ae2d11a0c7",
+    "src/outcomeaware/acquisition/scoring.py": "2c2824d2e3e304fc",
+    "src/outcomeaware/evolution/endpoints.py": "b46bc60e3fce3e4a",
+    "src/outcomeaware/evolution/transitions.py": "07b7b71b95ae7044",
+    "src/outcomeaware/experiments/endpoint_posterior.py": "6fd9bb1bc6b6fbd3",
+    "src/outcomeaware/models/bayeslin.py": "cb9f4d68abd7aff6"
+  },
+  "start_sequence": "RFCV"
+}

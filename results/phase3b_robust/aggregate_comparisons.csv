@@ -1,0 +1,6 @@
+comparator,label,aggregate_mean_auc_comparator,aggregate_mean_auc_outcomeaware,equally_weighted_mean_paired_difference,relative_auc_reduction,wins,ties,losses,n_starts_favourable,inference
+infobax,InfoBAX-Path,0.5944849382129331,0.5916944000259581,-0.002790538186975208,-0.004694043545263948,5,0,10,2,descriptive only; the frozen plan specified no aggregate hypothesis test
+psbax_path,PS-BAX-Path,0.5720018262098018,0.5916944000259581,0.019692573816156283,0.0344274666859776,5,0,10,0,descriptive only; the frozen plan specified no aggregate hypothesis test
+max_variance,Max predictive variance,0.5784458537741995,0.5916944000259581,0.013248546251758447,0.022903692999639333,4,0,11,0,descriptive only; the frozen plan specified no aggregate hypothesis test
+random,Random,0.5845193211502046,0.5916944000259581,0.007175078875753505,0.012275178280907056,7,0,8,1,descriptive only; the frozen plan specified no aggregate hypothesis test
+permuted_traffic,Permuted traffic,0.588830302489729,0.5916944000259581,0.0028640975362290897,0.004864045760075382,6,0,9,1,descriptive only; the frozen plan specified no aggregate hypothesis test

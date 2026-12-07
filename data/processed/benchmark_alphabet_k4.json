@@ -1,0 +1,84 @@
+{
+  "arrays": "data/processed/benchmark_alphabet_k4.npz",
+  "n_nodes": 256,
+  "name": "alphabet_k4",
+  "primary_model": "power(beta=1), delta_abs=1e-12, delta_sigma=0",
+  "reference_endpoint_distributions": {
+    "q05": {
+      "102": 0.04770301320047802,
+      "112": 0.8628948231218724,
+      "158": 0.08811524244151892,
+      "206": 0.0012869212361307412
+    },
+    "q25": {
+      "102": 0.025818527235985045,
+      "112": 0.974181472764015
+    },
+    "q50": {
+      "102": 0.00018273847147202418,
+      "112": 0.999817261528528
+    },
+    "q70": {
+      "206": 1.0
+    },
+    "q80": {
+      "112": 1.0
+    },
+    "q90": {
+      "112": 1.0
+    },
+    "q95": {
+      "102": 1.0
+    },
+    "q99": {
+      "112": 1.0
+    },
+    "wild_type": {
+      "112": 1.0
+    }
+  },
+  "residues_per_position": [
+    "VIPH",
+    "DGLN",
+    "GLRT",
+    "VYHL"
+  ],
+  "starts": {
+    "q05": {
+      "node": 175,
+      "sequence": "PLTL"
+    },
+    "q25": {
+      "node": 233,
+      "sequence": "HLRY"
+    },
+    "q50": {
+      "node": 12,
+      "sequence": "VDTV"
+    },
+    "q70": {
+      "node": 206,
+      "sequence": "HDTH"
+    },
+    "q80": {
+      "node": 82,
+      "sequence": "IGGH"
+    },
+    "q90": {
+      "node": 2,
+      "sequence": "VDGH"
+    },
+    "q95": {
+      "node": 38,
+      "sequence": "VLLH"
+    },
+    "q99": {
+      "node": 64,
+      "sequence": "IDGV"
+    },
+    "wild_type": {
+      "node": 0,
+      "sequence": "VDGV"
+    }
+  }
+}

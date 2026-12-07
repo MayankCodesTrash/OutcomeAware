@@ -1,0 +1,79 @@
+{
+  "arrays": "data/processed/benchmark_positions_01.npz",
+  "n_nodes": 400,
+  "name": "positions_01",
+  "primary_model": "power(beta=1), delta_abs=1e-12, delta_sigma=0",
+  "reference_endpoint_distributions": {
+    "q05": {
+      "199": 0.9999999999999998
+    },
+    "q25": {
+      "199": 0.9999999999999998
+    },
+    "q50": {
+      "199": 1.0
+    },
+    "q70": {
+      "199": 1.0000000000000002
+    },
+    "q80": {
+      "199": 1.0
+    },
+    "q90": {
+      "199": 1.0
+    },
+    "q95": {
+      "199": 0.9999999999999999
+    },
+    "q99": {
+      "199": 1.0
+    },
+    "wild_type": {
+      "199": 0.9999999999999999
+    }
+  },
+  "residues_per_position": [
+    "ACDEFGHIKLMNPQRSTVWY",
+    "ACDEFGHIKLMNPQRSTVWY",
+    "G",
+    "V"
+  ],
+  "starts": {
+    "q05": {
+      "node": 250,
+      "sequence": "PMGV"
+    },
+    "q25": {
+      "node": 104,
+      "sequence": "GFGV"
+    },
+    "q50": {
+      "node": 120,
+      "sequence": "HAGV"
+    },
+    "q70": {
+      "node": 174,
+      "sequence": "KRGV"
+    },
+    "q80": {
+      "node": 337,
+      "sequence": "TVGV"
+    },
+    "q90": {
+      "node": 299,
+      "sequence": "RYGV"
+    },
+    "q95": {
+      "node": 86,
+      "sequence": "FHGV"
+    },
+    "q99": {
+      "node": 198,
+      "sequence": "LWGV"
+    },
+    "wild_type": {
+      "node": 342,
+      "sequence": "VDGV"
+    }
+  }
+}

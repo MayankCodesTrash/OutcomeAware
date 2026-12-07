@@ -1,0 +1,157 @@
+{
+  "checks": [
+    {
+      "detail": "9 hashed, mismatches: []",
+      "name": "all nine frozen source hashes match",
+      "passed": true
+    },
+    {
+      "detail": "20 seeds, 52000-52019",
+      "name": "exactly 20 independent paired seeds",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "seed set matches the frozen plan",
+      "passed": true
+    },
+    {
+      "detail": "sizes [6]",
+      "name": "exactly six methods per seed",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "method set identical in every seed",
+      "passed": true
+    },
+    {
+      "detail": "120 arms",
+      "name": "exactly 120 completed experimental arms",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "no duplicate method-seed combinations",
+      "passed": true
+    },
+    {
+      "detail": "missing []",
+      "name": "no missing method-seed combinations",
+      "passed": true
+    },
+    {
+      "detail": "1200",
+      "name": "exactly 1,200 simulated measurement acquisitions",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "exactly 10 picks per arm",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "exactly 10 unique new measurements per arm",
+      "passed": true
+    },
+    {
+      "detail": "field absent in records",
+      "name": "no pick repeats an initial observation",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "observation count grows by one per round",
+      "passed": true
+    },
+    {
+      "detail": "max spread 0.00e+00",
+      "name": "identical round-zero JS within each paired seed",
+      "passed": true
+    },
+    {
+      "detail": "verified via round-zero JS identity and per-batch checks",
+      "name": "identical initial observations within each paired seed",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "finite evaluation metrics in every arm",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "finite AUC in every arm",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "JS within [0, log 2] in every arm",
+      "passed": true
+    },
+    {
+      "detail": "1320 values",
+      "name": "total variation within [0, 1]",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "posterior mode consistent across all arms",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "inflation is exactly 1.0 in all arms",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "prospective noise model consistent across all arms",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "n_rounds consistent across all arms",
+      "passed": true
+    },
+    {
+      "detail": "['calibrated_pairwise']",
+      "name": "model consistent across all arms",
+      "passed": true
+    },
+    {
+      "detail": "methods with NaN scores: ['random']",
+      "name": "non-finite acquisition scores confined to the random sentinel",
+      "passed": true
+    }
+  ],
+  "failed": [],
+  "n_arms": 120,
+  "n_checks": 25,
+  "n_passed": 25,
+  "seeds": [
+    52000,
+    52001,
+    52002,
+    52003,
+    52004,
+    52005,
+    52006,
+    52007,
+    52008,
+    52009,
+    52010,
+    52011,
+    52012,
+    52013,
+    52014,
+    52015,
+    52016,
+    52017,
+    52018,
+    52019
+  ],
+  "statistical_analysis_performed": false,
+  "total_acquisitions": 1200
+}

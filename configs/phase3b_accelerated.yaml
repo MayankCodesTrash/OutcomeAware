@@ -1,0 +1,78 @@
+# Accelerated competitive benchmark — PROPOSED, NOT LAUNCHED.
+# Development-selected computational settings only. No tuning against
+# competitive outcomes. Historical results and configs are untouched.
+config_version: 1
+status: proposed_not_launched
+
+benchmark:
+  slice: alphabet_k8
+  processed_dir: data/processed
+  start: q70                       # RFCV
+
+evolution:                         # preserved; do not change
+  rule: uniform
+  delta_abs: 1.0e-12
+  delta_sigma: 0.0
+
+model:
+  name: calibrated_pairwise
+  freeze_hyperparameters: true
+  intercept_sd: 5.0
+  init_main_sd: 2.0
+  init_pairwise_sd: 1.0
+  init_third_sd: 0.3
+  init_extra_noise_sd: 0.3
+  optimise_extra_noise: true
+
+posterior:
+  mode: coherent_uninflated        # Task 1; inflation forced to 1.0
+  candidate_noise: common          # never the hidden per-candidate variance
+
+acquisition:
+  budget: 512
+  n_rounds: 10
+  n_eval_samples: 256              # retained; see note below
+  # Development-selected: smallest count meeting median Spearman >= 0.95,
+  # median normalised regret <= 0.02, max regret <= 0.05 across 3 dev states.
+  # 16 and 32 failed on max regret (0.0966). Approximation tolerance, not a
+  # guarantee. See results/phase3b1/traffic_sensitivity.json.
+  n_traffic_samples: 64
+  n_execution_paths: 20            # InfoBAX-Path, unchanged from Phase 3B.1
+
+methods:
+  primary: path_relevance                  # OutcomeAware-Path
+  comparators:
+    - infobax                              # labelled InfoBAX-Path (see ERRATA E2)
+    - psbax_path                           # heuristic, no guarantee (ERRATA E3)
+    - max_variance
+    - random
+  controls:
+    - permuted_traffic                     # same n_traffic_samples as primary
+
+execution:
+  shared_initial_posterior_cache: true     # hyperparameters only; ~1988x on reuse
+  deterministic_seeds: true
+  per_arm_result_saving: true
+  resumable: true
+  cache_dir: results/phase3b_accel/runs
+  blas_threads: 1
+
+seeds:
+  # Confirmatory seeds, disjoint from Phase 3A (7000-7004) and the dev block
+  # (31000-31002). Not yet used anywhere.
+  seed_base: 52000
+  n_seeds: 20
+
+notes:
+  evaluation_samples: >
+    256 retained. Nested-sample comparison against 512 showed per-seed JS
+    shifts of up to 0.0192 nats at 256, 0.0228 at 128 and 0.0334 at 64. Those
+    shifts are comparable to the acquisition effects of interest (0.010-0.035
+    AUC), so reducing below 256 is not justified. Note this cuts both ways:
+    256 itself carries a shift of that order at a single evaluation point, and
+    AUC averages 11 such points, which is why the Phase 3A independent-replicate
+    AUC floor was the much smaller 0.0036.
+  no_superiority_claim: >
+    This is an approximation study for runtime only. It establishes nothing
+    about OutcomeAware's computational superiority; the Phase 3B.1 profiling
+    finding that InfoBAX-Path is cheaper per round still stands.

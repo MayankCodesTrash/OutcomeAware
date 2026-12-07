@@ -1,0 +1,131 @@
+config_version: 1
+status: frozen_not_launched
+study_type: supplementary within-protein robustness study; NOT an independent cross-protein
+  confirmation
+benchmark:
+  slice: alphabet_k6
+  processed_dir: data/processed
+evolution:
+  rule: uniform
+  delta_abs: 1.0e-12
+  delta_sigma: 0.0
+model:
+  name: calibrated_pairwise
+  freeze_hyperparameters: true
+  intercept_sd: 5.0
+  init_main_sd: 2.0
+  init_pairwise_sd: 1.0
+  init_third_sd: 0.3
+  init_extra_noise_sd: 0.3
+  optimise_extra_noise: true
+posterior:
+  mode: coherent_uninflated
+  candidate_noise: common
+acquisition:
+  budget: 162
+  n_rounds: 10
+  n_eval_samples: 256
+  n_traffic_samples: 64
+  n_execution_paths: 20
+methods:
+  primary: path_relevance
+  comparators:
+  - infobax
+  - psbax_path
+  - max_variance
+  - random
+  controls:
+  - permuted_traffic
+starts:
+- node: 710
+  sequence: PIPG
+  fitness: -5.948279513429972
+  fitness_percentile: 25.01930501930502
+  n_reachable_endpoints: 8
+  endpoint_entropy_nats: 0.8978351143326648
+  dominant_endpoint_probability: 0.6698787024616756
+  dominant_endpoint_node: 44
+  expected_walk_length: 6.560129349091794
+  target_percentile: 25.0
+- node: 539
+  sequence: QKCH
+  fitness: -5.30444564641053
+  fitness_percentile: 49.96138996138996
+  n_reachable_endpoints: 6
+  endpoint_entropy_nats: 1.2297875642700646
+  dominant_endpoint_probability: 0.5374226384774181
+  dominant_endpoint_node: 44
+  expected_walk_length: 7.101260037262736
+  target_percentile: 50.0
+- node: 1111
+  sequence: KDCT
+  fitness: -3.694442849249244
+  fitness_percentile: 74.98069498069498
+  n_reachable_endpoints: 5
+  endpoint_entropy_nats: 0.9601262943835265
+  dominant_endpoint_probability: 0.6835234123777257
+  dominant_endpoint_node: 44
+  expected_walk_length: 6.239176875353228
+  target_percentile: 75.0
+start_selection:
+  target_percentiles:
+  - 25.0
+  - 50.0
+  - 75.0
+  eligibility:
+    non_absorbing: true
+    min_reachable_endpoints: 2
+    min_endpoint_entropy_nats: 0.3
+  rule: nearest eligible genotype to each target fitness percentile; ties break to
+    the lowest node index
+  n_eligible: 1235
+  caveat: Eligibility uses ground-truth landscape structure, so the three starts are
+    deliberately nontrivial evolutionary prediction problems, not a random sample
+    of starting genotypes. Ground truth is used only to construct and score the benchmark
+    and is never visible to any acquisition method.
+seeds:
+  seed_base: 61000
+  n_seeds_per_start: 5
+  schedule:
+    PIPG:
+    - 61000
+    - 61001
+    - 61002
+    - 61003
+    - 61004
+    QKCH:
+    - 61100
+    - 61101
+    - 61102
+    - 61103
+    - 61104
+    KDCT:
+    - 61200
+    - 61201
+    - 61202
+    - 61203
+    - 61204
+statistics:
+  primary_metric: normalised trapezoidal AUC of endpoint Jensen-Shannon DIVERGENCE
+    (nats), rounds 0-10
+  report_per_start: true
+  aggregate: paired differences weighted equally across the three starting conditions
+  comparator_definitions: identical to the primary benchmark
+  independence: the three starting conditions are NOT independent biological datasets
+    and must not be pooled as such
+  preserve_unfavourable_results: true
+runtime_estimate:
+  per_arm_seconds:
+    path_relevance: 4.055661791166765
+    infobax: 4.294301641166678
+    psbax_path: 3.2106667711667662
+    max_variance: 3.169597211166613
+    random: 3.109957531166581
+    permuted_traffic: 4.036274661166894
+  per_paired_seed_seconds: 21.876459607000296
+  per_start_genotype_seconds: 109.38229803500148
+  total_seconds: 328.14689410500444
+  total_minutes: 5.469114901750074
+  n_arms: 90
+  n_acquisitions: 900
+random_seed: 20261206

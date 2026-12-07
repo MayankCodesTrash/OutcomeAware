@@ -1,0 +1,85 @@
+{
+  "arrays": "data/processed/benchmark_positions_12.npz",
+  "n_nodes": 400,
+  "name": "positions_12",
+  "primary_model": "power(beta=1), delta_abs=1e-12, delta_sigma=0",
+  "reference_endpoint_distributions": {
+    "q05": {
+      "103": 0.23704498797283324,
+      "385": 0.7629550120271669
+    },
+    "q25": {
+      "103": 0.07938051457610555,
+      "385": 0.9206194854238947
+    },
+    "q50": {
+      "103": 0.11101807750539618,
+      "385": 0.888981922494604
+    },
+    "q70": {
+      "103": 0.008940041499884548,
+      "385": 0.9910599585001156
+    },
+    "q80": {
+      "103": 0.6790290915302449,
+      "385": 0.32097090846975507
+    },
+    "q90": {
+      "385": 0.9999999999999999
+    },
+    "q95": {
+      "103": 0.9900098545461412,
+      "385": 0.009990145453858814
+    },
+    "q99": {
+      "385": 1.0
+    },
+    "wild_type": {
+      "385": 1.0
+    }
+  },
+  "residues_per_position": [
+    "V",
+    "ACDEFGHIKLMNPQRSTVWY",
+    "ACDEFGHIKLMNPQRSTVWY",
+    "V"
+  ],
+  "starts": {
+    "q05": {
+      "node": 243,
+      "sequence": "VPEV"
+    },
+    "q25": {
+      "node": 377,
+      "sequence": "VWVV"
+    },
+    "q50": {
+      "node": 91,
+      "sequence": "VFNV"
+    },
+    "q70": {
+      "node": 349,
+      "sequence": "VVLV"
+    },
+    "q80": {
+      "node": 114,
+      "sequence": "VGRV"
+    },
+    "q90": {
+      "node": 0,
+      "sequence": "VAAV"
+    },
+    "q95": {
+      "node": 113,
+      "sequence": "VGQV"
+    },
+    "q99": {
+      "node": 305,
+      "sequence": "VSGV"
+    },
+    "wild_type": {
+      "node": 45,
+      "sequence": "VDGV"
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "config": {
+    "acquisition": {
+      "budget": 162,
+      "n_eval_samples": 256,
+      "n_execution_paths": 20,
+      "n_rounds": 10,
+      "n_traffic_samples": 64
+    },
+    "benchmark": {
+      "processed_dir": "data/processed",
+      "slice": "alphabet_k6"
+    },
+    "config_version": 1,
+    "evolution": {
+      "delta_abs": 1e-12,
+      "delta_sigma": 0.0,
+      "rule": "uniform"
+    },
+    "methods": {
+      "comparators": [
+        "infobax",
+        "psbax_path",
+        "max_variance",
+        "random"
+      ],
+      "controls": [
+        "permuted_traffic"
+      ],
+      "primary": "path_relevance"
+    },
+    "model": {
+      "freeze_hyperparameters": true,
+      "init_extra_noise_sd": 0.3,
+      "init_main_sd": 2.0,
+      "init_pairwise_sd": 1.0,
+      "init_third_sd": 0.3,
+      "intercept_sd": 5.0,
+      "name": "calibrated_pairwise",
+      "optimise_extra_noise": true
+    },
+    "posterior": {
+      "candidate_noise": "common",
+      "mode": "coherent_uninflated"
+    },
+    "random_seed": 20261206,
+    "runtime_estimate": {
+      "n_acquisitions": 900,
+      "n_arms": 90,
+      "per_arm_seconds": {
+        "infobax": 4.294301641166678,
+        "max_variance": 3.169597211166613,
+        "path_relevance": 4.055661791166765,
+        "permuted_traffic": 4.036274661166894,
+        "psbax_path": 3.2106667711667662,
+        "random": 3.109957531166581
+      },
+      "per_paired_seed_seconds": 21.876459607000296,
+      "per_start_genotype_seconds": 109.38229803500148,
+      "total_minutes": 5.469114901750074,
+      "total_seconds": 328.14689410500444
+    },
+    "seeds": {
+      "n_seeds_per_start": 5,
+      "schedule": {
+        "KDCT": [
+          61200,
+          61201,
+          61202,
+          61203,
+          61204
+        ],
+        "PIPG": [
+          61000,
+          61001,
+          61002,
+          61003,
+          61004
+        ],
+        "QKCH": [
+          61100,
+          61101,
+          61102,
+          61103,
+          61104
+        ]
+      },
+      "seed_base": 61000
+    },
+    "start_selection": {
+      "caveat": "Eligibility uses ground-truth landscape structure, so the three starts are deliberately nontrivial evolutionary prediction problems, not a random sample of starting genotypes. Ground truth is used only to construct and score the benchmark and is never visible to any acquisition method.",
+      "eligibility": {
+        "min_endpoint_entropy_nats": 0.3,
+        "min_reachable_endpoints": 2,
+        "non_absorbing": true
+      },
+      "n_eligible": 1235,
+      "rule": "nearest eligible genotype to each target fitness percentile; ties break to the lowest node index",
+      "target_percentiles": [
+        25.0,
+        50.0,
+        75.0
+      ]
+    },
+    "starts": [
+      {
+        "dominant_endpoint_node": 44,
+        "dominant_endpoint_probability": 0.6698787024616756,
+        "endpoint_entropy_nats": 0.8978351143326648,
+        "expected_walk_length": 6.560129349091794,
+        "fitness": -5.948279513429972,
+        "fitness_percentile": 25.01930501930502,
+        "n_reachable_endpoints": 8,
+        "node": 710,
+        "sequence": "PIPG",
+        "target_percentile": 25.0
+      },
+      {
+        "dominant_endpoint_node": 44,
+        "dominant_endpoint_probability": 0.5374226384774181,
+        "endpoint_entropy_nats": 1.2297875642700646,
+        "expected_walk_length": 7.101260037262736,
+        "fitness": -5.30444564641053,
+        "fitness_percentile": 49.96138996138996,
+        "n_reachable_endpoints": 6,
+        "node": 539,
+        "sequence": "QKCH",
+        "target_percentile": 50.0
+      },
+      {
+        "dominant_endpoint_node": 44,
+        "dominant_endpoint_probability": 0.6835234123777257,
+        "endpoint_entropy_nats": 0.9601262943835265,
+        "expected_walk_length": 6.239176875353228,
+        "fitness": -3.694442849249244,
+        "fitness_percentile": 74.98069498069498,
+        "n_reachable_endpoints": 5,
+        "node": 1111,
+        "sequence": "KDCT",
+        "target_percentile": 75.0
+      }
+    ],
+    "statistics": {
+      "aggregate": "paired differences weighted equally across the three starting conditions",
+      "comparator_definitions": "identical to the primary benchmark",
+      "independence": "the three starting conditions are NOT independent biological datasets and must not be pooled as such",
+      "preserve_unfavourable_results": true,
+      "primary_metric": "normalised trapezoidal AUC of endpoint Jensen-Shannon DIVERGENCE (nats), rounds 0-10",
+      "report_per_start": true
+    },
+    "status": "frozen_not_launched",
+    "study_type": "supplementary within-protein robustness study; NOT an independent cross-protein confirmation"
+  },
+  "config_path": "configs/phase3b_robust.yaml",
+  "frozen_at": "2026-12-06T16:07:49-0600",
+  "frozen_at_note": "timestamp preserved from the original freeze; re-invocation does not overwrite it",
+  "source_hashes_sha256_16": {
+    "configs/phase3b_robust.yaml": "7e276d31da27a549",
+    "scripts/run_phase3b_robust.py": "29c7db0e34c4617a",
+    "src/outcomeaware/acquisition/bax.py": "003835bea07a5801",
+    "src/outcomeaware/acquisition/engine.py": "2d099efac1dc78ea",
+    "src/outcomeaware/acquisition/methods.py": "16e684ae2d11a0c7",
+    "src/outcomeaware/acquisition/scoring.py": "2c2824d2e3e304fc",
+    "src/outcomeaware/evolution/endpoints.py": "b46bc60e3fce3e4a",
+    "src/outcomeaware/evolution/transitions.py": "07b7b71b95ae7044",
+    "src/outcomeaware/experiments/endpoint_posterior.py": "6fd9bb1bc6b6fbd3",
+    "src/outcomeaware/models/bayeslin.py": "cb9f4d68abd7aff6"
+  }
+}

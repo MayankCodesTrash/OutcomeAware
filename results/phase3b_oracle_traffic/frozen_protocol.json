@@ -1,0 +1,13 @@
+{
+  "frozen_at": "2026-12-06T17:32:28-0600",
+  "intervention": "posterior-estimated traffic replaced by reference edge traversal probabilities from the complete measured landscape; fixed for the whole arm",
+  "source_hashes_sha256_16": {
+    "configs/phase3b_matched_budget.yaml": "2150aa9bfaae5975",
+    "configs/phase3b_robust.yaml": "7e276d31da27a549",
+    "scripts/oracle_traffic.py": "d74aed1018a3748e",
+    "src/outcomeaware/acquisition/engine.py": "2d099efac1dc78ea",
+    "src/outcomeaware/acquisition/methods.py": "16e684ae2d11a0c7",
+    "src/outcomeaware/acquisition/scoring.py": "2c2824d2e3e304fc"
+  },
+  "study_type": "privileged-information diagnostic; NOT deployable, NOT a confirmatory benchmark"
+}

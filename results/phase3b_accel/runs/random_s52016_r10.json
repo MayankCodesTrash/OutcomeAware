@@ -1,0 +1,215 @@
+{
+  "auc_js": 0.6781867076103172,
+  "budget": 512,
+  "candidate_noise": "common",
+  "history": [
+    {
+      "eval_seconds": 1.8456034660339355,
+      "jensen_shannon_nats": 0.6828805750682811,
+      "n_observed": 512,
+      "prob_on_reference_top_endpoint": 0.0,
+      "round": 0,
+      "support_size_prediction": 68,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9924630042352748
+    },
+    {
+      "eval_seconds": 1.1193325519561768,
+      "jensen_shannon_nats": 0.6777053876587154,
+      "n_observed": 513,
+      "prob_on_reference_top_endpoint": 0.0017790596166359692,
+      "round": 1,
+      "support_size_prediction": 75,
+      "top_endpoint_correct": false,
+      "total_variation": 0.99162898936296
+    },
+    {
+      "eval_seconds": 1.4571452140808105,
+      "jensen_shannon_nats": 0.6860623503373626,
+      "n_observed": 514,
+      "prob_on_reference_top_endpoint": 0.0,
+      "round": 2,
+      "support_size_prediction": 69,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9962592168068016
+    },
+    {
+      "eval_seconds": 1.302257776260376,
+      "jensen_shannon_nats": 0.67804532410392,
+      "n_observed": 515,
+      "prob_on_reference_top_endpoint": 0.0,
+      "round": 3,
+      "support_size_prediction": 76,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9899462380268691
+    },
+    {
+      "eval_seconds": 1.2767910957336426,
+      "jensen_shannon_nats": 0.6799514546127707,
+      "n_observed": 516,
+      "prob_on_reference_top_endpoint": 0.0,
+      "round": 4,
+      "support_size_prediction": 73,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9903284816122673
+    },
+    {
+      "eval_seconds": 1.5156598091125488,
+      "jensen_shannon_nats": 0.6641589010920184,
+      "n_observed": 517,
+      "prob_on_reference_top_endpoint": 0.005506088195629888,
+      "round": 5,
+      "support_size_prediction": 74,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9857190596887937
+    },
+    {
+      "eval_seconds": 1.541560411453247,
+      "jensen_shannon_nats": 0.6862699196811954,
+      "n_observed": 518,
+      "prob_on_reference_top_endpoint": 0.0,
+      "round": 6,
+      "support_size_prediction": 84,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9957906565758816
+    },
+    {
+      "eval_seconds": 1.5193626880645752,
+      "jensen_shannon_nats": 0.670933387234123,
+      "n_observed": 519,
+      "prob_on_reference_top_endpoint": 0.0023589713962936286,
+      "round": 7,
+      "support_size_prediction": 73,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9886636993017686
+    },
+    {
+      "eval_seconds": 1.6094508171081543,
+      "jensen_shannon_nats": 0.6737362105900109,
+      "n_observed": 520,
+      "prob_on_reference_top_endpoint": 0.0015496396058518637,
+      "round": 8,
+      "support_size_prediction": 64,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9901242182445691
+    },
+    {
+      "eval_seconds": 1.6347742080688477,
+      "jensen_shannon_nats": 0.6855787341294448,
+      "n_observed": 521,
+      "prob_on_reference_top_endpoint": 0.0,
+      "round": 9,
+      "support_size_prediction": 75,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9958047498872914
+    },
+    {
+      "eval_seconds": 1.4480836391448975,
+      "jensen_shannon_nats": 0.6759702382589401,
+      "n_observed": 522,
+      "prob_on_reference_top_endpoint": 0.0,
+      "round": 10,
+      "support_size_prediction": 63,
+      "top_endpoint_correct": false,
+      "total_variation": 0.9885945935447543
+    }
+  ],
+  "inflation": 1.0,
+  "js_delta": -0.0069103368093410555,
+  "js_final": 0.6759702382589401,
+  "js_initial": 0.6828805750682811,
+  "method": "random",
+  "model": "calibrated_pairwise",
+  "n_rounds": 10,
+  "picks": [
+    {
+      "acq_seconds": 0.008217573165893555,
+      "fit_seconds": 0.009439945220947266,
+      "node": 219,
+      "round": 0,
+      "score": NaN,
+      "sequence": "VRPY"
+    },
+    {
+      "acq_seconds": 0.006989002227783203,
+      "fit_seconds": 0.007575035095214844,
+      "node": 3508,
+      "round": 1,
+      "score": NaN,
+      "sequence": "CKDT"
+    },
+    {
+      "acq_seconds": 0.006315708160400391,
+      "fit_seconds": 0.00701904296875,
+      "node": 2075,
+      "round": 2,
+      "score": NaN,
+      "sequence": "SDPY"
+    },
+    {
+      "acq_seconds": 0.0064678192138671875,
+      "fit_seconds": 0.006871938705444336,
+      "node": 2657,
+      "round": 3,
+      "score": NaN,
+      "sequence": "RLVQ"
+    },
+    {
+      "acq_seconds": 0.006858348846435547,
+      "fit_seconds": 0.007861137390136719,
+      "node": 489,
+      "round": 4,
+      "score": NaN,
+      "sequence": "VFFQ"
+    },
+    {
+      "acq_seconds": 0.007211923599243164,
+      "fit_seconds": 0.007617950439453125,
+      "node": 1228,
+      "round": 5,
+      "score": NaN,
+      "sequence": "MRCT"
+    },
+    {
+      "acq_seconds": 0.006859540939331055,
+      "fit_seconds": 0.007196903228759766,
+      "node": 879,
+      "round": 6,
+      "score": NaN,
+      "sequence": "GVFE"
+    },
+    {
+      "acq_seconds": 0.0069925785064697266,
+      "fit_seconds": 0.007892370223999023,
+      "node": 594,
+      "round": 7,
+      "score": NaN,
+      "sequence": "GLLA"
+    },
+    {
+      "acq_seconds": 0.0066378116607666016,
+      "fit_seconds": 0.007488250732421875,
+      "node": 3533,
+      "round": 8,
+      "score": NaN,
+      "sequence": "CFCL"
+    },
+    {
+      "acq_seconds": 0.007075786590576172,
+      "fit_seconds": 0.007920503616333008,
+      "node": 1261,
+      "round": 9,
+      "score": NaN,
+      "sequence": "MRFL"
+    }
+  ],
+  "posterior_mode": "coherent_uninflated",
+  "seed": 52016,
+  "timing": {
+    "acquisition_seconds_total": 0.0696260929107666,
+    "eval_seconds_total": 16.270021677017212,
+    "initial_fit_seconds": 0.009474992752075195,
+    "refit_seconds_total": 0.07688307762145996,
+    "wall_seconds": 16.428373336791992
+  }
+}
