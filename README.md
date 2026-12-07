@@ -12,8 +12,6 @@ each mutational edge. It is compared with adapted Bayesian Algorithm Execution
 baselines (InfoBAX-Path, PS-BAX-Path), max-variance sampling, random selection
 and a permuted-traffic control, on the GB1 protein landscape.
 
-The write-up (methods, results, limitations, AI-use note) is the accompanying
-PDF report. This repository holds the code and the archived raw results.
 
 ## Requirements
 
